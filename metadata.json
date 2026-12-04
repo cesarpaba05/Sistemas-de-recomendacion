@@ -1,0 +1,8 @@
+{
+  "name": "Apriori Studio",
+  "description": "Plataforma de análisis de sistemas de recomendación con algoritmo Apriori, generación de datos sintéticos por sector, grafos de nodos y decisiones comerciales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
